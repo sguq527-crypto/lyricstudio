@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">LyricPulse</string>
+    <string name="studio_tagline">AI Song Video Maker</string>
+    <string name="tab_audio">Audio</string>
+    <string name="tab_lyrics">Lyrics</string>
+    <string name="tab_motion">Motion</string>
+    <string name="tab_stage">Stage</string>
+    <string name="tab_effects">Effects</string>
+    <string name="action_export">Export MP4</string>
+    <string name="action_projects">Projects</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+</resources>

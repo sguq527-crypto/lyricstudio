@@ -1,0 +1,6 @@
+{
+  "name": "LyricPulse",
+  "description": "AI song video maker studio with audio-reactive lip-sync animation, kinetic lyrics, real-time visual effects, and customizable backgrounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
